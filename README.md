@@ -7,7 +7,7 @@ cat << 'EOF' > README.md
 ## Anggota Tim
 | Nama | NIM | GitHub | Peran |
 | :--- | :--- | :--- | :--- |
-| Syarifah | Isi NIM | username-github | Project Lead & Repo Maintainer |
+| Syarifah | 240131119 | syarifahluyyy31-wq | Project Lead & Repo Maintainer |
 | Friska | Isi NIM | username-github | Backend Developer |
 | Yuwinda | 240131127 | Yuwinda29 | Frontend Developer |
 | Rakib | Isi NIM | username-github | Dokumentasi & Quality Assurance |
